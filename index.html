@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wanderlust Travels</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="navbar">
+    <div class="logo">Wanderlust</div>
+    <nav class="nav-links">
+      <a href="#hero">Home</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#trip-planner">Trip Planner</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Discover Your Next Adventure</h1>
+      <p>From mountains to beaches, find the perfect escape just for you.</p>
+      <a href="#destinations" class="btn-primary">Explore Destinations</a>
+    </div>
+  </section>
+
+  <!-- Destinations Section -->
+  <section id="destinations" class="section">
+    <h2 class="section-title">Popular Destinations</h2>
+    <p class="section-subtitle">
+      Handpicked places to make your trip unforgettable.
+    </p>
+
+    <div class="card-grid">
+      <!-- Card 1 -->
+      <article class="card" data-destination="swiss-alps">
+        <div class="card-image card-image-1"></div>
+        <div class="card-body">
+          <h3>Swiss Alps</h3>
+          <p>
+            Experience breathtaking views, snowy peaks, and cozy cabins in one
+            of the most scenic mountain ranges in the world.
+          </p>
+          <span class="tag">Mountains</span>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="card" data-destination="maldives">
+        <div class="card-image card-image-2"></div>
+        <div class="card-body">
+          <h3>Maldives</h3>
+          <p>
+            Crystal-clear water, white sand beaches, and overwater villas make
+            this the perfect tropical paradise.
+          </p>
+          <span class="tag">Beach</span>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="card" data-destination="tokyo">
+        <div class="card-image card-image-3"></div>
+        <div class="card-body">
+          <h3>Tokyo</h3>
+          <p>
+            A vibrant mix of tradition and technology with neon streets, temples,
+            and incredible food.
+          </p>
+          <span class="tag">City</span>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="card" data-destination="santorini">
+        <div class="card-image card-image-4"></div>
+        <div class="card-body">
+          <h3>Santorini</h3>
+          <p>
+            Famous for its blue-domed churches, sunsets, and cliffside villages
+            overlooking the Aegean Sea.
+          </p>
+          <span class="tag">Romantic</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Trip Planner Section (NEW) -->
+  <section id="trip-planner" class="section">
+    <h2 class="section-title">Trip Planner</h2>
+    <p class="section-subtitle">
+      Click on any destination card above to see a simple trip plan.
+    </p>
+
+    <div class="planner">
+      <div class="planner-message" id="planner-message">
+        No destination selected yet. Click on a card to start planning your trip!
+      </div>
+
+      <div class="planner-content hidden" id="planner-content">
+  <h3 id="planner-title">Destination Name</h3>
+  <p id="planner-description">Short description here...</p>
+
+  <div class="planner-grid">
+    <div>
+      <h4>Best Hotels</h4>
+      <ul id="planner-hotels">
+        <!-- Filled by JavaScript -->
+      </ul>
+    </div>
+    <div>
+      <h4>Places to Visit</h4>
+      <ul id="planner-places">
+        <!-- Filled by JavaScript -->
+      </ul>
+    </div>
+  </div>
+
+  <p class="planner-duration">
+    Suggested duration: <span id="planner-duration">4–5 days</span>
+  </p>
+
+  <!-- NEW: Rough budget -->
+  <p class="planner-budget">
+    Rough budget (per person): <span id="planner-budget">₹80,000–1,00,000</span>
+  </p>
+</div>
+
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section section-alt">
+    <div class="about-container">
+      <div>
+        <h2 class="section-title">Why Travel With Us?</h2>
+        <p>
+          We help you plan stress-free trips with curated experiences, trusted
+          partners, and personalized recommendations based on your interests.
+        </p>
+        <ul class="feature-list">
+          <li>✓ Custom itineraries for every budget</li>
+          <li>✓ 24/7 support during your trip</li>
+          <li>✓ Handpicked stays and experiences</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA Section -->
+  <section id="contact" class="section">
+    <h2 class="section-title">Plan Your Trip</h2>
+    <p class="section-subtitle">
+      Ready to go? Send us your details and we’ll get back with ideas.
+    </p>
+
+    <form class="contact-form">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Your name" />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="you@example.com" />
+      </div>
+
+      <div class="form-group">
+        <label for="destination">Preferred Destination</label>
+        <input id="destination" type="text" placeholder="e.g., Maldives" />
+      </div>
+
+      <div class="form-group">
+        <label for="message">Anything else?</label>
+        <textarea id="message" rows="4" placeholder="Tell us about your dream trip"></textarea>
+      </div>
+
+      <button type="submit" class="btn-primary">Send Request</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 Wanderlust Travels. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
